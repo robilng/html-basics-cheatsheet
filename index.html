@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML learning page with examples of important elements and attributes">
+    <title>HTML Cheatsheet - Home</title>
+</head>
+<body>
+    <header id="start">
+        <h1>HTML Cheatsheet</h1>
+        <p>A learning page covering essential HTML elements, input types, and attributes.</p>
+        <nav aria-label="Hauptnavigation">
+            <a href="#text">Text</a>
+            <a href="#links">Links</a>
+            <a href="#lists">Lists</a>
+            <a href="#media">Media</a>
+            <a href="#tables">Tables</a>
+            <a href="#forms">Forms</a>
+            <a href="#strukture">Structure</a>
+            <a href="secondsite.html">Second page</a>
+        </nav>
+    </header>
+
+    <!--This is a comment-->
+
+    <main>
+        <section id="text">
+            <h2>1. Headings and text</h2>
+            <h1>Heading 1</h1>
+            <p>this is the text in paragraph under heading 1</p>
+            <p>this is the text under the first paragraph</p>
+            <h2>Heading 2</h2>
+            <p>lorem6 and enter generates a placeholder text with 6 words:</p>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <h3>Heading 3</h3>
+            <h4>some HTML text using Entities:</h4>
+                <p>5 &lt; 10</p>
+                <p>10 &gt; 5</p>
+                <p>Tom &amp; Jerry</p>
+                <p>Temperature: 25&deg;C</p>
+                <p>Copyright &copy; 2026</p>
+                <p>Price: 25&euro;</p>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+            <hr>
+            <p><u>underlined element</u><br><b>bold element</b><br><u><b>underlined bold element</b></u></p>
+            <p><strong>Important text</strong>, <em>emphasized text</em>, <i>italic text</i>, <mark>highlighted text</mark> und <small>small print</small>.</p>
+            <p>Water: H<sub>2</sub>O, Area: m<sup>2</sup>, Code: <code>console.log('Hallo')</code></p>
+            <pre><code>&lt;p&gt;This HTML code is displayed as text.&lt;/p&gt;</code></pre>
+            <blockquote>HTML describes the structure of a web page.</blockquote>
+            <p><abbr title="HyperText Markup Language">HTML</abbr> is a markup language.</p>
+        </section>
+
+        <section id="links">
+            <h2>2. Links and attributes</h2>
+            <p><a href="https://en.wikipedia.org/wiki/HTML5" target="_self">This is a link to Wikipedia refering HTML5 in same tab</a></p>
+            <p><a href="https://en.wikipedia.org/wiki/HTML5" target="_blank" rel="noopener noreferrer">This is a link to Wikipedia refering HTML5 in new tab</a></p>
+            <p><a href="secondsite.html" target="_blank" rel="noopener noreferrer">This is a link to a second page in new tab</a></p>
+            <p><a href="mailto:beispiel@example.com">Send an email</a> | <a href="tel:+41000000000">Phone link (example number)</a> | <a href="#start">Back to top</a></p>
+            <p id="attribut-demo" class="hinweis" title="Example of id, class, and title">This paragraph demonstrates the attributes <code>id</code>, <code>class</code> und <code>title</code>.</p>
+        </section>
+
+        <section id="lists">
+            <h2>3. Lists</h2>
+            <h3>Unordered list</h3>
+            <ul><li>Apple</li><li>Pear</li><li>Banana</li></ul>
+            <h3>Ordered list</h3>
+            <ol start="1"><li>Create an HTML file</li><li>Open it in a browser</li><li>Check the result</li></ol>
+            <h3>Description list</h3>
+            <dl><dt>HTML</dt><dd>Structure and meaning</dd><dt>CSS</dt><dd>Appearance and layout</dd><dt>JavaScript</dt><dd>Interaction and behavior</dd></dl>
+        </section>
+
+        <section id="media">
+            <h2>4. Images and media</h2>
+            <figure>
+                <img src="alplandscape.png" alt="Turquoise lake surrounded by green Alpine mountains" width="960" height="540" loading="lazy">
+                <figcaption>Example image using <code>src</code>, <code>alt</code>, <code>width</code>, <code>height</code> and <code>loading</code>.</figcaption>
+            </figure>
+            <p>Audio and video use <code>controls</code>, <code>source</code> and <code>type</code>. No additional media files are required here.</p>
+            <audio controls preload="none" aria-label="Audio player without a media file">Your browser does not support the audio element.</audio>
+            <p class="hint">This audio player only demonstrates HTML structure and has no audio file.</p>
+        </section>
+
+        <section id="tables">
+            <h2>5. Tables</h2>
+            <table>
+                <caption>Important HTML elements</caption>
+                <thead><tr><th scope="col">Element</th><th scope="col">Function</th></tr></thead>
+                <tbody><tr><td><code>&lt;p&gt;</code></td><td>Paragraph</td></tr><tr><td><code>&lt;a&gt;</code></td><td>Link</td></tr><tr><td><code>&lt;img&gt;</code></td><td>Image</td></tr></tbody>
+                <tfoot><tr><td colspan="2">The table demonstrates thead, tbody, tfoot und colspan.</td></tr></tfoot>
+            </table>
+        </section>
+
+        <section id="forms">
+            <h2>6. Forms and input types</h2>
+            <p>This form demonstrates input fields. It does not send data to a server.</p>
+            <form id="demo-form" onsubmit="return false;">
+                <fieldset>
+                    <legend>Personal information</legend>
+                    <label for="name">Name (text, required)</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" minlength="2" maxlength="50" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" minlength="8" autocomplete="new-password">
+                    <label for="age">Age</label>
+                    <input id="age" name="age" type="number" min="0" max="120" step="1" value="25">
+                    <label for="date">Date (date)</label>
+                    <input id="date" name="datum" type="date">
+                    <label for="color">Color</label>
+                    <input id="color" name="color" type="color" value="green">
+                    <label for="volume">Value</label>
+                    <input id="volume" name="volume" type="range" min="0" max="100" value="50">
+                </fieldset>
+                <fieldset>
+                    <legend>Selection</legend>
+                    <label><input type="checkbox" name="newsletter" checked> Subscribe to newsletter</label>
+                    <label><input type="radio" name="modus" value="basic" checked>Basic</label>
+                    <label><input type="radio" name="modus" value="advanced">Advanced</label>
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic"><option value="html">HTML</option><option value="css">CSS</option><option value="js">JavaScript</option></select>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Your message here"></textarea>
+                    <label for="file">File</label>
+                    <input id="file" name="file" type="file" accept=".pdf,.txt,.png,.jpg,.jpeg">
+                    <label for="disabled">Disabled field</label>
+                    <input id="disabled" type="text" value="Not editable" disabled>
+                </fieldset>
+                <button type="submit">Test form</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <section id="structure">
+            <h2>7. Semantic structure and interactive elements</h2>
+            <article><h3>Article</h3><p>A self-contained piece of content within a page.</p></article>
+            <aside class="hinweis">An <code>aside</code> contains supplementary information.</aside>
+            <details><summary>Open details (details / summary)</summary><p>This text appears when the details are opened.</p></details>
+            <p>Progress: <progress value="65" max="100">65 %</progress></p>
+            <p>Measurement: <meter min="0" max="100" low="30" high="80" optimum="60" value="70">70 von 100</meter></p>
+            <p>Ane <span>span</span> marks text within a line. An <code>div</code> groups general content.</p>
+        </section>
+    </main>
+    <footer><p>HTML learning project | <a href="#start">Back to top</a> | <a href="secondsite.html">Second page</a></p></footer>
+</body>
+</html>
